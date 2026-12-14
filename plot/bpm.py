@@ -10,7 +10,7 @@ HR_ORANGE = 190
 HR_RED = 220
 
 
-def plot_heart_rate(session_id, path=None, show=True):
+def plot_heart_rate(session_id, path=None):
     """
     Plot the heart rate of one session.
     Area above 190 bpm is orange, area above 220 bpm is red.
@@ -75,10 +75,8 @@ def plot_heart_rate(session_id, path=None, show=True):
         ax.legend(loc="upper left")
         ax.grid(alpha=0.3)
         fig.tight_layout()
-
-    if show:
-        plt.show()
-    return fig
+    plt.show()
+    return None
 
 
 if __name__ == "__main__":

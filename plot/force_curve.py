@@ -110,5 +110,5 @@ def plot_session_force_curves(
             ),
         ]
     )
-
-    return fig, ax
+    plt.show()
+    return None
